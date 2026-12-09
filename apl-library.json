@@ -1,20 +1,20 @@
 {
-  "name": "hl7",
-  "package": "hl7",
-  "version": "1.0.0",
-  "title": "مكتبة hl7 — مكتبة hl7 للغة APL للغة APL",
-  "description": "مكتبة hl7 للغة APL. كلمات عربية للغة APL تلف حزمة hl7.",
-  "entry": "hl7_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "hl7"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "hl7"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-hl7"
+ "name": "hl7",
+ "package": "hl7",
+ "version": "1.0.0",
+ "title": "مكتبة hl7 للغة APL",
+ "description": "مكتبة hl7 للغة APL. كلمات عربية للغة APL تلف حزمة hl7.",
+ "entry": "hl7_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "hl7"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "hl7"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-hl7"
 }
