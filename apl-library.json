@@ -3,7 +3,7 @@
  "package": "hl7",
  "version": "1.0.0",
  "title": "مكتبة hl7 للغة APL",
- "description": "مكتبة hl7 للغة APL. كلمات عربية للغة APL تلف حزمة hl7.",
+ "description": "تحليل رسائل HL7 الطبية بأسماء عربية: الوصول إلى الحقول وبناء خطة التحليل.",
  "entry": "hl7_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
